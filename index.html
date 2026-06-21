@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertex University | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Added smooth scroll behavior for in-page anchors */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body style="background-color: #0b0f19; font-family: system-ui, -apple-system, sans-serif; margin: 0; color: #fff;">
+
+    <nav class="navbar" style="
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center;
+        width: 100%;
+        padding-left: 4rem;
+        padding-right: 4rem;
+        position: sticky; 
+        top: 0; 
+        z-index: 100;
+        background: rgba(11, 15, 25, 0.8);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    ">
+        <div class="nav-logo" style="font-size: 1.25rem; font-weight: 700;"><a href="index.html" style="color: #fff; text-decoration: none;">Vertex University</a></div>
+        <ul class="nav-links" style="display: flex; gap: 2rem; list-style: none; margin: 0; padding: 0;">
+            <li><a href="index.html" class="active" style="color: #38bdf8; text-decoration: none; font-weight: 500;">Home</a></li>
+            <li><a href="about.html" style="color: #94a3b8; text-decoration: none; font-weight: 500; transition: color 0.3s;">About & History</a></li>
+            <li><a href="academics.html" style="color: #94a3b8; text-decoration: none; font-weight: 500; transition: color 0.3s;">Academics</a></li>
+            <li><a href="admissions.html" style="color: #94a3b8; text-decoration: none; font-weight: 500; transition: color 0.3s;">Admissions</a></li>
+            <li><a href="contact.html" style="color: #94a3b8; text-decoration: none; font-weight: 500; transition: color 0.3s;">Contact & Location</a></li>
+        </ul>
+    </nav>
+
+<header class="hero" style="
+    background: linear-gradient(to right, rgba(11, 15, 25, 0.92), rgba(11, 15, 25, 0.75)), url('images/uni_image.png') no-repeat center center / cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 9rem 2rem 6rem 2rem;
+    min-height: 85vh;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.15);
+">
+    <div class="hero-content" style="flex: 1.1; text-align: left; animation: fadeInUp 1s ease-out forwards; max-width: 600px; margin-left: 6rem;">
+        <span class="hero-tag" style="
+            color: #38bdf8; 
+            font-weight: 700; 
+            display: inline-block; 
+            margin-bottom: 1rem; 
+            letter-spacing: 3px; 
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            animation: pulseGlow 2s infinite alternate;
+        ">ESTABLISHED 1998</span>
+        
+        <h1 class="animated-gradient-text" style="
+            font-size: 4rem; 
+            line-height: 1.1; 
+            margin-bottom: 1.5rem; 
+            font-weight: 800; 
+            letter-spacing: -1.5px;
+            background: linear-gradient(to right, #ffffff, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        ">Architecting the Next Digital Generation</h1>
+        
+        <p style="color: #94a3b8; margin-bottom: 2.5rem; font-size: 1.2rem; line-height: 1.6;">
+            Empowering forward-thinking builders through intensive hands-on technological frameworks, deep computer science research pipelines, and global corporate alignments.
+        </p>
+        
+        <div class="cta-container" style="display: flex; gap: 1.5rem;">
+            <a href="admissions.html" class="btn-animate-primary" style="
+                background: #38bdf8; 
+                color: #0b0f19; 
+                padding: 1rem 2.5rem; 
+                border-radius: 12px; 
+                font-weight: 600; 
+                text-decoration: none; 
+                box-shadow: 0 4px 25px rgba(56, 189, 248, 0.4);
+                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            ">Apply Now</a>
+            <a href="academics.html" class="btn-animate-secondary" style="
+                border: 1px solid rgba(255,255,255,0.2); 
+                color: #fff; 
+                padding: 1rem 2.5rem; 
+                border-radius: 12px; 
+                font-weight: 600; 
+                text-decoration: none; 
+                background: rgba(255,255,255,0.05); 
+                backdrop-filter: blur(4px);
+                transition: all 0.3s ease;
+            ">Explore Courses</a>
+        </div>
+    </div>
+
+    <div class="hero-image-frame" style="
+        flex: 0.8;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 6rem;
+        animation: floatImage 6s ease-in-out infinite;
+    ">
+        <div style="
+            position: absolute;
+            width: 110%;
+            height: 110%;
+            border: 2px dashed rgba(56, 189, 248, 0.3);
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: rotateRing 20s linear infinite;
+            z-index: 1;
+        "></div>
+
+        <div class="interactive-card" style="
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            height: 460px;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+            transform: perspective(1000px) rotateY(-10deg) rotateX(5deg);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        ">
+            <img src="images/uni_image.png" alt="Vertex University Campus Architecture" style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: transform 0.8s ease;
+            ">
+            <div style="
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+                            linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+                background-size: 20px 20px;
+                pointer-events: none;
+            "></div>
+        </div>
+    </div>
+</header>
+
+    <section class="stats-section" style="background: #090c14; padding: 4rem 2rem;">
+        <div class="stats-grid" style="display: flex; justify-content: space-around; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; gap: 2rem;">
+            <div class="stat-card" data-target="15200" style="text-align: center;"><span class="stat-number" style="font-size: 3rem; font-weight: 800; color: #38bdf8;">15,200</span><span class="stat-suffix" style="font-size: 2rem; font-weight: 800; color: #38bdf8;">+</span><p style="color: #64748b; margin-top: 0.5rem; font-weight: 500;">Active Undergraduates</p></div>
+            <div class="stat-card" data-target="52" style="text-align: center;"><span class="stat-number" style="font-size: 3rem; font-weight: 800; color: #38bdf8;">52</span><span class="stat-suffix" style="font-size: 2rem; font-weight: 800; color: #38bdf8;">+</span><p style="color: #64748b; margin-top: 0.5rem; font-weight: 500;">Accredited Degree Patches</p></div>
+            <div class="stat-card" data-target="28" style="text-align: center;"><span class="stat-number" style="font-size: 3rem; font-weight: 800; color: #38bdf8;">28</span><span class="stat-suffix" style="font-size: 2rem; font-weight: 800; color: #38bdf8;">+</span><p style="color: #64748b; margin-top: 0.5rem; font-weight: 500;">Years of Academic Legacy</p></div>
+            <div class="stat-card" data-target="96" style="text-align: center;"><span class="stat-number" style="font-size: 3rem; font-weight: 800; color: #38bdf8;">96</span><span class="stat-suffix" style="font-size: 2rem; font-weight: 800; color: #38bdf8;">%</span><p style="color: #64748b; margin-top: 0.5rem; font-weight: 500;">Immediate Placement Rate</p></div>
+        </div>
+    </section>
+
+    <section class="featured-courses" style="background: #0b0f19; padding: 6rem 2rem;">
+        <h2 class="section-title" style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; font-weight: 700;">Featured Academic Paths</h2>
+        <div class="courses-grid" style="display: flex; gap: 2rem; max-width: 1200px; margin: 0 auto; justify-content: center; flex-wrap: wrap;">
+            
+            <div class="course-card" style="background: #111827; border-radius: 16px; overflow: hidden; width: 350px; border: 1px solid rgba(255,255,255,0.05); transition: transform 0.3s;">
+                <div class="course-img-wrapper" style="height: 200px; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500" alt="Software Architecture UI Screen" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-info" style="padding: 1.5rem;">
+                    <span class="dept-badge" style="background: rgba(56, 189, 248, 0.1); color: #38bdf8; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; display: inline-block; margin-bottom: 1rem;">Engineering</span>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 600;">B.Tech Computer Science</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.5;">Master machine learning pathways, advanced cloud matrix optimization pipelines, and mathematical discrete algorithm models.</p>
+                </div>
+            </div>
+
+            <div class="course-card" style="background: #111827; border-radius: 16px; overflow: hidden; width: 350px; border: 1px solid rgba(255,255,255,0.05); transition: transform 0.3s;">
+                <div class="course-img-wrapper" style="height: 200px; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500" alt="Robotics System Array" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-info" style="padding: 1.5rem;">
+                    <span class="dept-badge" style="background: rgba(56, 189, 248, 0.1); color: #38bdf8; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; display: inline-block; margin-bottom: 1rem;">Engineering</span>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 600;">B.Tech Automation & Robotics</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.5;">Integrates advanced kinetic microcontrollers, embedded custom firmware paths, and deep control loop designs.</p>
+                </div>
+            </div>
+
+            <div class="course-card see-more-card" style="background: rgba(56, 189, 248, 0.03); border-radius: 16px; border: 1px dashed rgba(56, 189, 248, 0.2); width: 350px; display: flex; align-items: center; padding: 1.5rem; box-sizing: border-box;">
+                <div class="see-more-content">
+                    <div class="see-more-icon" style="font-size: 2rem; margin-bottom: 1rem;">➡️</div>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 600;">Looking for something else?</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.5; margin-bottom: 1.5rem;">We offer over 50+ specialized undergraduate, master's, and elite doctorate research credentials tailored to your goals.</p>
+                    <a href="academics.html" class="btn btn-primary" style="color: white; text-decoration: none; font-weight: 600;">View All Programs →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <footer class="global-footer" style="background: #090c14; padding: 5rem 2rem 2rem 2rem; border-top: 1px solid rgba(255,255,255,0.05);">
+        <div class="footer-top-grid" style="display: flex; justify-content: space-between; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; gap: 3rem;">
+            
+            <div class="footer-column branding-col" style="flex: 1; min-width: 250px;">
+                <h3 class="footer-logo" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Vertex University</h3>
+                <p class="footer-description" style="color: #64748b; font-size: 0.95rem; line-height: 1.5; margin-bottom: 1.5rem;">Architecting the next digital generation through intensive hands-on development ecosystems, research pipelines, and global corporate alignments.</p>
+                
+                <div class="accreditation-badges" style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <span class="badge" style="background: #111827; border: 1px solid rgba(255,255,255,0.1); padding: 0.25rem 0.5rem; border-radius: 6px; font-size: 0.75rem; color: #94a3b8;">Tier-1 Accredited</span>
+                    <span class="badge" style="background: #111827; border: 1px solid rgba(255,255,255,0.1); padding: 0.25rem 0.5rem; border-radius: 6px; font-size: 0.75rem; color: #94a3b8;">ISO 9001:2026</span>
+                </div>
+
+                <div class="footer-social-wrapper">
+                    <h5 style="color: #fff; margin-bottom: 0.5rem; font-weight: 600;">Connect Ecosystem</h5>
+                    <div class="social-links-grid" style="display: flex; gap: 0.75rem;">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University LinkedIn Profile" style="color: #64748b; transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University Instagram Feed" style="color: #64748b; transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University Facebook Page" style="color: #64748b; transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University YouTube Media Channel" style="color: #64748b; transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University X Channel Feed" style="color: #64748b; transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-column" style="flex: 1; min-width: 200px;">
+                <h4 style="color: #fff; margin-bottom: 1rem; font-weight: 600;">Academic Registry</h4>
+                <ul class="footer-links" style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem;">
+                    <li><a href="academics.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Computer Science Matrix</a></li>
+                    <li><a href="academics.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Automation & Robotics</a></li>
+                    <li><a href="academics.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Data Analytics & AI Core</a></li>
+                    <li><a href="academics.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">International Commerce</a></li>
+                    <li><a href="academics.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Digital Media Arts</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column" style="flex: 1; min-width: 200px;">
+                <h4 style="color: #fff; margin-bottom: 1rem; font-weight: 600;">Campus Resources</h4>
+                <ul class="footer-links" style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem;">
+                    <li><a href="admissions.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Tuition Matrix Ledger</a></li>
+                    <li><a href="placements.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Placement Metrics Dashboard</a></li>
+                    <li><a href="about.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Historical Milestones & Bento</a></li>
+                    <li><a href="contact.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Campus Mapping & Terminal</a></li>
+                    <li><a href="admissions.html" style="color: #64748b; text-decoration: none; font-size: 0.95rem;">Student Registration Hub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col" style="flex: 1.2; min-width: 250px;">
+                <h4 style="color: #fff; margin-bottom: 1rem; font-weight: 600;">Institutional Operations</h4>
+                <p class="contact-info-line" style="color: #64748b; font-size: 0.95rem; line-height: 1.4; display: flex; gap: 0.5rem;">📍 <span>Building 4, Sector 7 Computing Innovation Quad, Tech City Core District, TC 94103</span></p>
+                <p class="contact-info-line" style="color: #64748b; font-size: 0.95rem; line-height: 1.4; display: flex; gap: 0.5rem;">📞 <span>Administrative Desk: +1 (555) 019-2831</span></p>
+                <p class="contact-info-line" style="color: #64748b; font-size: 0.95rem; line-height: 1.4; display: flex; gap: 0.5rem;">📨 <span>Registrar Mail: admissions@vertex.edu</span></p>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider" style="border: 0; border-top: 1px solid rgba(255,255,255,0.05); margin: 3rem 0 2rem 0;">
+
+        <div class="footer-bottom-bar" style="display: flex; justify-content: space-between; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; gap: 1rem;">
+            <p class="copyright-text" style="color: #475569; font-size: 0.85rem;">&copy; 2026 Vertex University. All Institutional Rights Reserved.</p>
+            <ul class="compliance-links" style="list-style: none; padding: 0; display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                <li><a href="#" style="color: #475569; text-decoration: none; font-size: 0.85rem;">Privacy Framework Agreement</a></li>
+                <li><a href="#" style="color: #475569; text-decoration: none; font-size: 0.85rem;">Data Transmission Terms</a></li>
+                <li><a href="#" style="color: #475569; text-decoration: none; font-size: 0.85rem;">Web Accessibility Standards</a></li>
+                <li><a href="#" style="color: #475569; text-decoration: none; font-size: 0.85rem;">Nondiscrimination Ledger Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Analytics & Corporate Linkages | Vertex University</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Unified Shared Global Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-logo"><a href="index.html">Vertex University</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & History</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html" class="active">Placements</a></li>
+            <li><a href="contact.html">Contact & Location</a></li>
+        </ul>
+    </nav>
+
+    <!-- Placement Metrics Hero Board -->
+    <header class="placement-hero">
+        <div class="placement-hero-bg"></div>
+        <div class="hero-content-wrapper">
+            <span class="hero-tag">Vertex Career Progression Matrix</span>
+            <h2>Where Global Enterprise Meets Engineering Excellence</h2>
+            <p>Our Corporate Relations and Placement Cell links academic theory with market implementation pipelines, setting records for deployment velocity year after year.</p>
+        </div>
+    </header>
+
+    <!-- Interactive Placement Stats Counter Array -->
+    <section class="stats-section" style="padding-top: 0;">
+        <div class="stats-grid">
+            <div class="stat-card" data-target="96"><span class="stat-number">0</span><span class="stat-suffix">%</span><p>Immediate Placement Rate</p></div>
+            <div class="stat-card" data-target="48"><span class="stat-number">0</span><span class="stat-suffix"> LPA</span><p>Highest CTC Offered</p></div>
+            <div class="stat-card" data-target="12"><span class="stat-number">0</span><span class="stat-suffix"> LPA</span><p>Average Salary Matrix</p></div>
+            <div class="stat-card" data-target="320"><span class="stat-number">0</span><span class="stat-suffix">+</span><p>Eminent Hiring Partners</p></div>
+        </div>
+    </section>
+
+    <!-- Departmental Salary & Placement Ledger Matrix -->
+    <section class="salary-breakdown">
+        <h2 class="section-title">Salary Packages by Department (Class of 2025)</h2>
+        <p style="text-align:center; color: var(--text-muted); margin-top:-2rem; margin-bottom: 3rem;">Click columns <span>↕</span> to dynamically sort metrics by package values or total hires.</p>
+        
+        <div class="table-wrapper">
+            <table id="placementTable">
+                <thead>
+                    <tr>
+                        <th data-type="string">Academic Department <span>↕</span></th>
+                        <th data-type="number">Students Placed (%) <span>↕</span></th>
+                        <th data-type="number">Average CTC ($ / LPA) <span>↕</span></th>
+                        <th data-type="number">Highest CTC ($ / LPA) <span>↕</span></th>
+                        <th data-type="number">Total Core Offers <span>↕</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Computer Science Engineering</td><td>98.4%</td><td>16.5</td><td>48.0</td><td>242</td></tr>
+                    <tr><td>Automation & Robotics</td><td>94.1%</td><td>13.2</td><td>32.5</td><td>88</td></tr>
+                    <tr><td>Data Analytics & AI Core</td><td>96.8%</td><td>15.0</td><td>42.0</td><td>54</td></tr>
+                    <tr><td>Financial Accounting & Commerce</td><td>92.0%</td><td>8.5</td><td>18.0</td><td>110</td></tr>
+                    <tr><td>International Business Logic</td><td>91.5%</td><td>9.2</td><td>22.0</td><td>65</td></tr>
+                    <tr><td>Digital Design & Media Arts</td><td>89.3%</td><td>7.8</td><td>16.5</td><td>42</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Live Filtering Prime Corporate Recruiter Log -->
+    <section class="recruitment-partners">
+        <h2 class="section-title">Our Premier Recruiting Networks</h2>
+        
+        <div class="filter-container">
+            <button class="recruiter-filter-btn active" data-recruiter-filter="all">All Sectors</button>
+            <button class="recruiter-filter-btn" data-recruiter-filter="tech">Core Technology</button>
+            <button class="recruiter-filter-btn" data-recruiter-filter="finance">Banking & Finance</button>
+            <button class="recruiter-filter-btn" data-recruiter-filter="consulting">Consulting & Analytics</button>
+        </div>
+
+        <div class="recruiter-grid">
+            <!-- Tech Partner -->
+            <div class="recruiter-card" data-recruiter-cat="tech">
+                <div class="recruiter-logo">💻</div>
+                <h3>Microsoft Corp.</h3>
+                <span class="sector-tag tag-tech">Core Tech & Cloud</span>
+                <p>Recruits heavily for Systems Engineers, Cloud Architects, and AI Core Research Assistants.</p>
+            </div>
+            <!-- Tech Partner -->
+            <div class="recruiter-card" data-recruiter-cat="tech">
+                <div class="recruiter-logo">🚀</div>
+                <h3>Google Cloud Node</h3>
+                <span class="sector-tag tag-tech">Infrastructure</span>
+                <p>Focuses on full-stack web engineering, pipeline scaling, and microservices management.</p>
+            </div>
+            <!-- Finance Partner -->
+            <div class="recruiter-card" data-recruiter-cat="finance">
+                <div class="recruiter-logo">🏦</div>
+                <h3>Goldman Sachs</h3>
+                <span class="sector-tag tag-finance">Investment Banking</span>
+                <p>Targets Quantitative Data Analysts, Risk Assessment Engineers, and Financial Models Builders.</p>
+            </div>
+            <!-- Finance Partner -->
+            <div class="recruiter-card" data-recruiter-cat="finance">
+                <div class="recruiter-logo">💳</div>
+                <h3>J.P. Morgan Chase</h3>
+                <span class="sector-tag tag-finance">Fintech Global</span>
+                <p>Hires enterprise logic application builders and international transactional network compliance managers.</p>
+            </div>
+            <!-- Consulting Partner -->
+            <div class="recruiter-card" data-recruiter-cat="consulting">
+                <div class="recruiter-logo">📊</div>
+                <h3>Deloitte Consulting</h3>
+                <span class="sector-tag tag-consulting">Strategic Operations</span>
+                <p>Onboards cross-functional optimization consultants and technical infrastructure appraisers.</p>
+            </div>
+            <!-- Consulting Partner -->
+            <div class="recruiter-card" data-recruiter-cat="consulting">
+                <div class="recruiter-logo">🎯</div>
+                <h3>McKinsey & Company</h3>
+                <span class="sector-tag tag-consulting">Management Matrix</span>
+                <p>Looks for enterprise automation leaders, data miners, and corporate scaling specialists.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Five-Year Placement History Timeline Report Grid -->
+    <section class="placement-history-bento">
+        <h2 class="section-title">Institutional Placement History & Growth</h2>
+        <div class="bento-grid">
+            <div class="bento-item bento-large">
+                <div class="bento-icon">📈</div>
+                <h3>5-Year Exponential Progression</h3>
+                <p>Since 2021, our Median Salary Matrix has scaled by 42%. This rapid growth stems from the introduction of our specialized technical electives, practical sandbox laboratory testing, and forced internship validation phases between semesters.</p>
+            </div>
+            <div class="bento-item">
+                <div class="bento-icon">🌟</div>
+                <h3>Class of 2025</h3>
+                <p><strong>96% Base Placement.</strong> 412 distinct corporate offers processed. 18 international career deployments logged across Tokyo, London, and Singapore hubs.</p>
+            </div>
+            <div class="bento-item">
+                <div class="bento-icon">💼</div>
+                <h3>Class of 2024</h3>
+                <p><strong>95.2% Base Placement.</strong> Overcome macro-market challenges with 85+ early pre-placement conversion files via summer engineering internships.</p>
+            </div>
+            <div class="bento-item bento-medium">
+                <div class="bento-icon">🏆</div>
+                <h3>Legacy Core Milestones (2021 - 2023)</h3>
+                <p>Maintained a steady 93%+ placement baseline throughout global remote shifts. Successfully engineered 12 incubator startups, which later returned to campus as active, fully authorized tier-1 recruitment providers.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="global-footer">
+        <div class="footer-top-grid">
+            
+            <div class="footer-column branding-col">
+                <h3 class="footer-logo">Vertex University</h3>
+                <p class="footer-description">Architecting the next digital generation through intensive hands-on development ecosystems, research pipelines, and global corporate alignments.</p>
+                
+                <div class="accreditation-badges">
+                    <span class="badge">Tier-1 Accredited</span>
+                    <span class="badge">ISO 9001:2026</span>
+                </div>
+
+                <div class="footer-social-wrapper">
+                    <h5>Connect Ecosystem</h5>
+                    <div class="social-links-grid">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University LinkedIn Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University Instagram Feed">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University Facebook Page">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University YouTube Media Channel">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        </a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Vertex University X Channel Feed">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Academic Registry</h4>
+                <ul class="footer-links">
+                    <li><a href="academics.html">Computer Science Matrix</a></li>
+                    <li><a href="academics.html">Automation & Robotics</a></li>
+                    <li><a href="academics.html">Data Analytics & AI Core</a></li>
+                    <li><a href="academics.html">International Commerce</a></li>
+                    <li><a href="academics.html">Digital Media Arts</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Campus Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="admissions.html">Tuition Matrix Ledger</a></li>
+                    <li><a href="placements.html">Placement Metrics Dashboard</a></li>
+                    <li><a href="about.html">Historical Milestones & Bento</a></li>
+                    <li><a href="contact.html">Campus Mapping & Terminal</a></li>
+                    <li><a href="admissions.html">Student Registration Hub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h4>Institutional Operations</h4>
+                <p class="contact-info-line">📍 <span>Building 4, Sector 7 Computing Innovation Quad, Tech City Core District, TC 94103</span></p>
+                <p class="contact-info-line">📞 <span>Administrative Desk: +1 (555) 019-2831</span></p>
+                <p class="contact-info-line">📨 <span>Registrar Mail: admissions@vertex.edu</span></p>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom-bar">
+            <p class="copyright-text">&copy; 2026 Vertex University. All Institutional Rights Reserved.</p>
+            <ul class="compliance-links">
+                <li><a href="#">Privacy Framework Agreement</a></li>
+                <li><a href="#">Data Transmission Terms</a></li>
+                <li><a href="#">Web Accessibility Standards</a></li>
+                <li><a href="#">Nondiscrimination Ledger Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
